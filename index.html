@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta name="theme-color" content="#0b192c"/>
+<meta name="google" content="notranslate"/>
+<title>ALL INDIA NO 1</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,-apple-system,sans-serif}
+body{background:#f4f6fa;color:#0f172a;padding-bottom:112px}
+header{background:#0b192c;color:#fff;text-align:center;padding:18px 12px}
+header p{font-size:12px;color:#cbd5e1;margin-top:4px}
+.c{max-width:720px;margin:0 auto;padding:12px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}
+button,a.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border:1px solid #cbd5e1;background:#fff;color:#0f172a;padding:11px;border-radius:10px;font-size:13px;font-weight:600;cursor:pointer;touch-action:manipulation}
+.b{background:#1d4ed8;color:#fff;border-color:#1d4ed8}.g{background:#16a34a;color:#fff;border-color:#16a34a}
+.r{background:#fee2e2;color:#b91c1c;border-color:#fecaca}.w{width:100%;margin-bottom:8px}.s{padding:6px 10px;font-size:12px;border-radius:7px;white-space:nowrap}
+.bar,.cd{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:10px 12px;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px}
+.bar span,.cd>div:first-child{min-width:0;overflow-wrap:anywhere}
+.cd p{color:#64748b;margin-top:2px}.ac,.row,.sh{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.sh{margin-bottom:8px}.sh h2{font-size:16px;margin-right:auto}.row{justify-content:flex-end;margin-top:8px}
+input,select{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;font-size:14px;background:#fff;margin-bottom:8px}
+.fh{position:fixed;right:14px;bottom:14px;background:#16a34a;color:#fff;border:none;border-radius:99px;padding:12px 16px;z-index:20}
+.mb{position:fixed;inset:0;background:rgba(15,23,42,.55);display:none;align-items:center;justify-content:center;padding:14px;z-index:50}
+.mb.op{display:flex}.md{background:#fff;border-radius:12px;width:100%;max-width:520px;padding:15px;max-height:85vh;overflow-y:auto}
+.box,.pi{border-radius:8px;padding:9px;font-size:12px;margin-bottom:8px}
+.box{background:#f0fdf4;border:1px solid #bbf7d0;color:#166534}.pi{background:#f8fafc;border:1px solid #e2e8f0}
+</style>
+</head>
+<body>
+<header><h1 id="bt">ALL INDIA NO 1</h1><p id="bg">हर काम का एक समाधान, हर व्यक्ति को रोजगार।</p></header>
+<main class="c">
+<div class="g2" id="tg">
+<button id="t-rozgar" class="b" type="button" data-a="tab" data-t="rozgar">1. Rozgar (20 Kaam)</button>
+<button id="t-ride" type="button" data-a="tab" data-t="ride">2. Ride &amp; Travel</button>
+<button id="t-bazaar" type="button" data-a="tab" data-t="bazaar">3. Online Bazaar</button>
+<button id="t-delivery" type="button" data-a="tab" data-t="delivery">4. Fast Delivery Hub</button>
+</div>
+<button class="g w" type="button" data-a="add">+ Naya Kaam / Product Jorein</button>
+<div class="g2">
+<button class="b" type="button" data-a="launch">Launch &amp; Play Store</button>
+<button class="g" type="button" data-a="join">Kaam / Seller ke liye jure</button>
+</div>
+<button class="b w" type="button" data-a="psgo">Play Store Link / Share</button>
+<div class="g2">
+<button type="button" data-a="pay">Payment &amp; Commission</button>
+<button type="button" data-a="sheet">Sheet Connect</button>
+</div>
+<div class="bar"><span id="st">Ready • Fixed Commission Mode</span><button class="s" type="button" data-a="cart">Cart (<span id="cc">0</span>)</button></div>
+<input id="sq" placeholder="Is tab mein kaam, ride, product ya service khojein..."/>
+<div class="sh"><h2 id="sh">1. Rozgar — 20 Kaam</h2><button class="s" type="button" data-a="exp">Export JSON</button><button class="s r" type="button" data-a="rst">Reset</button></div>
+<div id="cl"></div>
+</main>
+<button class="fh" type="button" data-a="hlp">Help</button>
+<div id="mb" class="mb"><div id="mc" class="md"></div></div>
+<script>
+(()=>{
+const K='ain1_v37';
+const R=['इलेक्ट्रिशियन','प्लंबर','घर की सफाई','AC रिपेयर','फ्रिज रिपेयर','वॉशिंग मशीन रिपेयर','पेंटर','कारपेंटर','वेल्डर','राजमिस्त्री','मजदूर','ड्राइवर','कुक','डिलीवरी बॉय','सिक्योरिटी गार्ड','घरेलू कामगार','ब्यूटीशियन','मोबाइल रिपेयर','कंप्यूटर रिपेयर','गार्डनिंग करने वाले'];
+const M={rozgar:'1. Rozgar — 20 Kaam',ride:'2. Ride & Travel',bazaar:'3. Online Bazaar',delivery:'4. Fast Delivery Hub'};
+const $=id=>document.getElementById(id);
+const E=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const num=v=>{const n=+v;return Number.isFinite(n)&&n>0?n:0};
+const str=(v,fb='')=>typeof v==='string'?v:(v==null?fb:String(v));
+const obj=v=>(v&&typeof v==='object'&&!Array.isArray(v))?v:{};
+const itemOk=x=>x&&typeof x==='object'&&str(x.id)&&str(x.t);
+const arr=(v,fb)=>Array.isArray(v)&&v.some(itemOk)?v.filter(itemOk):fb;
+const arrEmpty=v=>Array.isArray(v)?v.filter(x=>x&&typeof x==='object'):[];
+const safeUrl=u=>{const s=str(u).trim();return /^https?:\/\//i.test(s)?s:''};
+const cleanPhone=p=>str(p).replace(/\D/g,'').slice(-10);
+const D=()=>({
+  co:{n:'ALL INDIA NO 1',tg:'हर काम का एक समाधान, हर व्यक्ति को रोजगार।',wa:'',upi:'',fee:'99',ps:''},
+  fixed:{rozgar:'30',ride:'25',bazaar:'15',delivery:'20'},
+  rozgar:R.map((t,i)=>({id:'r'+i,t,m:'Fixed ₹30/task',f:'99',fx:'30'})),
+  ride:[{id:'rd1',t:'Bike / Commute',m:'Fixed ₹15/ride',f:'79',fx:'15'},{id:'rd2',t:'Auto / E-Rickshaw',m:'Fixed ₹25/ride',f:'149',fx:'25'},{id:'rd3',t:'Cab / Outstation',m:'Fixed ₹40/ride',f:'399',fx:'40'}],
+  bazaar:[{id:'b1',t:'Kirana Combo',m:'Fixed ₹15/order',f:'299',fx:'15'},{id:'b2',t:'Electronics',m:'Fixed ₹20/order',f:'599',fx:'20'},{id:'b3',t:'Fashion Set',m:'Fixed ₹20/order',f:'599',fx:'20'}],
+  delivery:[{id:'d1',t:'Parcel Drop',m:'Fixed ₹20/order',f:'99',fx:'20'},{id:'d2',t:'Medicine Express',m:'Fixed ₹15/order',f:'69',fx:'15'},{id:'d3',t:'Bulk Delivery',m:'Fixed ₹35/order',f:'199',fx:'35'}],
+  bk:[],py:[],wk:[],cart:[],sh:''
+});
+const load=()=>{
+  try{
+    const d=D(),x=obj(JSON.parse(localStorage.getItem(K)||'null')),xc=obj(x.co),xf=obj(x.fixed);
+    return{
+      ...d,...x,
+      co:{n:str(xc.n,d.co.n)||d.co.n,tg:str(xc.tg,d.co.tg)||d.co.tg,wa:cleanPhone(xc.wa),upi:str(xc.upi).trim(),fee:String(num(xc.fee)||99),ps:safeUrl(xc.ps)},
+      fixed:{rozgar:String(num(xf.rozgar)||30),ride:String(num(xf.ride)||25),bazaar:String(num(xf.bazaar)||15),delivery:String(num(xf.delivery)||20)},
+      rozgar:arr(x.rozgar,d.rozgar),ride:arr(x.ride,d.ride),bazaar:arr(x.bazaar,d.bazaar),delivery:arr(x.delivery,d.delivery),
+      bk:arrEmpty(x.bk),py:arrEmpty(x.py),wk:arrEmpty(x.wk),cart:arrEmpty(x.cart),sh:safeUrl(x.sh)
+    };
+  }catch{return D()}
+};
+let S=load(),T='rozgar',deferredPrompt=null,busy=false;
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredPrompt=e});
+const fxVal=tab=>str(S.fixed&&S.fixed[tab],'20')||'20';
+const setErr=msg=>{const el=$('st');if(el)el.textContent='Error: '+str(msg,'unknown')};
+window.addEventListener('error',e=>setErr(e&&e.message));
+window.addEventListener('unhandledrejection',e=>setErr(e&&e.reason&&e.reason.message||e&&e.reason));
+
+const syncTabUI=()=>{
+  if(!M[T])T='rozgar';
+  const tg=$('tg');
+  if(tg)tg.querySelectorAll('button').forEach(x=>x.classList.toggle('b',x.dataset.t===T));
+  if($('sh'))$('sh').textContent=M[T];
+};
+const calc=(m,v,a)=>{const amt=num(a),val=num(v);return m==='pct'?Math.round(amt*Math.min(100,val)/100):Math.min(amt,Math.round(val))};
+const itemFx=(i,tab=T)=>i&&i.fx!=null&&i.fx!==''?num(i.fx):num(fxVal(tab));
+const cartTotals=()=>S.cart.reduce((acc,x)=>{
+  const tab=M[x.rl]?x.rl:T;
+  return{tot:acc.tot+num(x.f),ct:acc.ct+itemFx(x,tab)};
+},{tot:0,ct:0});
+
+const rn=()=>{
+  const clEl=$('cl');if(!clEl)return;
+  if(!Array.isArray(S[T])||!S[T].length)S[T]=D()[T]||[];
+  const q=str($('sq')&&$('sq').value).toLowerCase().trim();
+  const list=S[T].filter(i=>str(i.t).toLowerCase().includes(q)||str(i.m).toLowerCase().includes(q));
+  clEl.innerHTML=list.length?list.map(i=>`<div class="cd"><div><h3>${E(i.t)}</h3><p>${E(i.m||'Service')} • ₹${E(num(i.f))} • Comm: ₹${E(itemFx(i,T))}</p></div><div class="ac"><button class="s b" type="button" data-a="bk" data-id="${E(i.id)}">Book</button><button class="s" type="button" data-a="atc" data-id="${E(i.id)}">+Cart</button><button class="s g" type="button" data-a="pi" data-id="${E(i.id)}">Pay</button><button class="s r" type="button" data-a="dl" data-id="${E(i.id)}">Del</button></div></div>`).join(''):'<div class="cd"><p>Koi item nahi mila.</p></div>';
+};
+const sv=msg=>{
+  let saved=true;
+  try{localStorage.setItem(K,JSON.stringify(S))}catch{saved=false}
+  if($('bt'))$('bt').textContent=str(S.co.n,'ALL INDIA NO 1')||'ALL INDIA NO 1';
+  if($('bg'))$('bg').textContent=str(S.co.tg,'हर काम का एक समाधान, हर व्यक्ति को रोजगार।');
+  if($('cc'))$('cc').textContent=String(S.cart.length);
+  if($('st'))$('st').textContent=saved?(msg||$('st').textContent):((msg?msg+' • ':'')+'Storage warning');
+  syncTabUI();
+  rn();
+  requestAnimationFrame(rn);
+};
+const op=h=>{const mc=$('mc'),mb=$('mb');if(!mc||!mb)return;mc.innerHTML=h;mb.classList.add('op')};
+const cl=()=>{const mb=$('mb');if(mb)mb.classList.remove('op')};
+const sy=p=>{
+  const u=safeUrl(S.sh);
+  if(!u)return;
+  try{fetch(u,{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/json'},body:JSON.stringify(p)}).catch(()=>{})}catch{}
+};
+const live=()=>{
+  const md=$('pmd'),cv=$('pcm'),av=$('pa'),pv=$('cprev');
+  if(!md||!cv||!av||!pv)return;
+  const c=calc(md.value,cv.value,av.value);
+  pv.textContent=`Company Comm: ₹${c} | Provider: ₹${Math.max(0,num(av.value)-c)}`;
+};
+const opP=(o={})=>{
+  const e=o.editId?S.py.find(x=>str(x.id)===str(o.editId)):null;
+  const rl=M[o.role]||o.role||(e&&M[e.rl]?e.rl:T);
+  const md=(o.mode||(e&&e.md))==='pct'?'pct':'fixed';
+  const cm=o.comm??(e?e.cm:fxVal(rl));
+  const u=str(o.upi??(e?e.u:S.co.upi)).trim();
+  const a=o.amount??(e?e.a:(o.fee??S.co.fee));
+  const nt=str(o.note??(e?e.n:(o.title||'Booking')));
+  const st=str(o.status||(e?e.s:'pending'));
+  const eid=str((e?e.id:o.keepId)||'');
+  const amtUpi=num(a)||99;
+  const ul=u?`upi://pay?pa=${encodeURIComponent(u)}&pn=${encodeURIComponent(S.co.n)}&am=${encodeURIComponent(amtUpi)}&cu=INR&tn=${encodeURIComponent(nt)}`:'';
+  const rows=S.py.slice().reverse().map(p=>`<div class="pi"><b>₹${E(num(p.a))} — ${E(str(p.n,'Booking'))}</b> (${E(str(p.s,'pending'))})<br/>Comm: ₹${calc(p.md,p.cm,p.a)} • UPI: ${E(str(p.u)||'-')}<div class="ac" style="margin-top:6px"><button class="s b" type="button" data-a="pe" data-id="${E(p.id)}">Edit</button><button class="s g" type="button" data-a="ps" data-id="${E(p.id)}" data-s="paid">Paid</button><button class="s" type="button" data-a="ps" data-id="${E(p.id)}" data-s="pending">Pending</button><button class="s r" type="button" data-a="pd" data-id="${E(p.id)}">Del</button></div></div>`).join('')||'<p style="font-size:12px;color:#64748b">Koi payment nahi.</p>';
+  op(`<h3>${eid?'Payment Edit':'Payment & Commission'}</h3><div class="box">Fixed ₹ default • % toggle • UPI optional</div><input id="pid" type="hidden" value="${E(eid)}"/><select id="prl"><option value="rozgar" ${rl=='rozgar'?'selected':''}>Rozgar</option><option value="ride" ${rl=='ride'?'selected':''}>Ride</option><option value="bazaar" ${rl=='bazaar'?'selected':''}>Bazaar</option><option value="delivery" ${rl=='delivery'?'selected':''}>Delivery</option></select><select id="pmd"><option value="fixed" ${md=='fixed'?'selected':''}>Fixed ₹</option><option value="pct" ${md=='pct'?'selected':''}>Percentage %</option></select><input id="pcm" type="number" min="0" value="${E(num(cm))}"/><input id="pu" value="${E(u)}" placeholder="UPI optional"/><input id="pa" type="number" min="0" value="${E(num(a))}"/><div class="box" id="cprev"></div><input id="pn" value="${E(nt)}"/><select id="ps"><option value="pending" ${st=='pending'?'selected':''}>Pending</option><option value="paid" ${st=='paid'?'selected':''}>Paid</option><option value="failed" ${st=='failed'?'selected':''}>Failed</option><option value="refunded" ${st=='refunded'?'selected':''}>Refunded</option></select><div class="row">${ul?`<a class="btn s g" href="${E(ul)}">UPI App</a>`:''}<button class="s b" type="button" data-a="upis">UPI Save</button><button class="s g" type="button" data-a="psv">${eid?'Update':'Save'}</button><button class="s" type="button" data-a="cl">Close</button></div><h4 style="margin:10px 0 6px">Records (${S.py.length})</h4>${rows}`);
+  live();
+  ['pmd','pcm','pa'].forEach(id=>{const el=$(id);if(el){el.addEventListener('input',live);el.addEventListener('change',live)}});
+};
+const cartM=()=>{
+  const {tot,ct}=cartTotals();
+  const rows=S.cart.map((x,i)=>`<div class="pi"><b>${E(str(x.t,'Item'))}</b> — ₹${E(num(x.f))} <button class="s r" style="float:right" type="button" data-a="rmc" data-i="${i}">X</button></div>`).join('')||'<p>Cart khali hai.</p>';
+  op(`<h3>Cart</h3>${rows}<div class="box">Total: ₹${tot} • Comm: ₹${ct}</div><div class="row"><button class="s g" type="button" data-a="co">Order Confirm</button><button class="s" type="button" data-a="cl">Close</button></div>`);
+};
+const psModal=()=>{
+  const url=safeUrl(S.co.ps);
+  op(`<h3>Play Store &amp; Install</h3><div class="box">HTML se seedha Play Store par publish nahi hota. Pehle .aab banakar Play Console mein upload karein, phir yahan live link daalein.</div>${url?`<div class="row" style="justify-content:flex-start"><a class="btn s g" href="${E(url)}" target="_blank" rel="noopener noreferrer">Open Play Store</a><button class="s b" type="button" data-a="psshare">Share Link</button></div>`:'<p style="font-size:12px;color:#64748b">Abhi Play Store URL set nahi hai. Launch &amp; Play Store mein link save karein.</p>'}<div class="row"><button class="s" type="button" data-a="pwa">Install PWA</button><button class="s" type="button" data-a="cl">Close</button></div>`);
+};
+
+document.addEventListener('keydown',ev=>{if(ev.key==='Escape')cl()});
+document.addEventListener('click',ev=>{
+  if(ev.target&&ev.target.id==='mb')return cl();
+  const b=ev.target&&ev.target.closest?ev.target.closest('[data-a]'):null;
+  if(!b)return;
+  const a=b.dataset.a,id=str(b.dataset.id);
+  if(a==='tab'){const t=b.dataset.t;if(!M[t])return;T=t;syncTabUI();return rn()}
+  if(a==='cl')return cl();
+  if(a==='cart')return cartM();
+  if(a==='psgo')return psModal();
+  if(a==='psshare'){const url=safeUrl(S.co.ps);if(!url)return;if($('st'))$('st').textContent='Sharing link...';(async()=>{try{if(navigator.share){await navigator.share({title:S.co.n,url});return sv('Play Store link shared')}if(navigator.clipboard&&navigator.clipboard.writeText){await navigator.clipboard.writeText(url);return sv('Play Store link copied')}}catch{}sv(url)})();return}
+  if(a==='pwa'){if(busy)return;if(deferredPrompt){busy=true;(async()=>{try{deferredPrompt.prompt();const res=await deferredPrompt.userChoice;deferredPrompt=null;sv('Install: '+(res&&res.outcome||'done'))}finally{busy=false}})();return}return sv('Browser menu se Install / Add to Home Screen karein')}
+  if(a==='rmc'){const i=+b.dataset.i;if(Number.isInteger(i)&&i>=0&&i<S.cart.length){S.cart.splice(i,1);sv('Cart updated');return cartM()}return}
+  if(a==='co'){if(!S.cart.length)return sv('Cart khali hai');const {tot,ct}=cartTotals();const ord={id:'o'+Date.now(),type:'order',t:'Order',total:tot,comm:ct,items:S.cart.slice(),at:new Date().toISOString()};S.bk.push(ord);sy(ord);S.cart=[];cl();return sv('Order saved')}
+  if(a==='atc'){const i=(S[T]||[]).find(x=>x.id===id);if(i){S.cart.push({id:i.id,t:i.t,rl:T,f:num(i.f),fx:itemFx(i,T)});return sv('Cart: '+S.cart.length)}return}
+  if(a==='dl'){S[T]=(S[T]||[]).filter(x=>x.id!==id);return sv('Removed')}
+  if(a==='pay')return opP({role:T,comm:fxVal(T)});
+  if(a==='pi'){const i=(S[T]||[]).find(x=>x.id===id);return i?opP({title:i.t,fee:i.f,role:T,comm:itemFx(i,T)}):undefined}
+  if(a==='upis'){S.co.upi=str($('pu')&&$('pu').value).trim();S.co.fee=String(num($('pa')&&$('pa').value)||99);sv('UPI saved');return opP({keepId:$('pid')&&$('pid').value,role:$('prl')&&$('prl').value,mode:$('pmd')&&$('pmd').value,comm:num($('pcm')&&$('pcm').value),upi:S.co.upi,amount:S.co.fee,note:$('pn')&&$('pn').value,status:$('ps')&&$('ps').value})}
+  if(a==='psv'){const eid=str($('pid')&&$('pid').value),existing=eid?S.py.find(x=>x.id===eid):null,rawRl=str($('prl')&&$('prl').value),rl=M[rawRl]?rawRl:(existing&&M[existing.rl]?existing.rl:T),rc={id:eid||'p'+Date.now(),rl,md:($('pmd')&&$('pmd').value)==='pct'?'pct':'fixed',cm:String(num($('pcm')&&$('pcm').value)),u:str($('pu')&&$('pu').value).trim(),a:String(num($('pa')&&$('pa').value)),n:str($('pn')&&$('pn').value).trim()||'Booking',s:str($('ps')&&$('ps').value,'pending'),at:existing&&existing.at||new Date().toISOString()};if(rc.u)S.co.upi=rc.u;if(existing)S.py=S.py.map(x=>x.id===eid?{...x,...rc}:x);else S.py.push(rc);sy(rc);sv('Payment saved');return opP({editId:rc.id})}
+  if(a==='pe')return opP({editId:id});
+  if(a==='ps'){const p=S.py.find(x=>x.id===id);if(p){p.s=str(b.dataset.s,'pending');sv('Updated');return opP({editId:id})}return}
+  if(a==='pd'){S.py=S.py.filter(x=>x.id!==id);sv('Deleted');return opP()}
+  if(a==='add')return op(`<h3>+ Naya Item</h3><input id="an" placeholder="Naam"/><input id="af" type="number" min="0" value="199"/><input id="afx" type="number" min="0" value="${E(fxVal(T))}"/><div class="row"><button class="s g" type="button" data-a="asv">Save</button><button class="s" type="button" data-a="cl">Close</button></div>`);
+  if(a==='asv'){const t=str($('an')&&$('an').value).trim();if(!t)return sv('Naam daalein');const fx=String(num($('afx')&&$('afx').value)||fxVal(T));S[T].unshift({id:'c'+Date.now(),t,m:`Fixed ₹${fx}`,f:String(num($('af')&&$('af').value)),fx});cl();return sv('Added: '+t)}
+  if(a==='bk'){const i=(S[T]||[]).find(x=>x.id===id);if(!i)return;const fx=itemFx(i,T);return op(`<h3>Book: ${E(i.t)}</h3><input id="bn" placeholder="Naam"/><input id="bp" placeholder="10-digit Phone"/><div class="row"><button class="s g" type="button" data-a="bsv" data-id="${E(i.id)}" data-fx="${E(fx)}">Confirm</button><button class="s" type="button" data-a="cl">Close</button></div>`)}
+  if(a==='bsv'){const i=(S[T]||[]).find(x=>x.id===id);const title=i?i.t:'Booking',fee=i?num(i.f):0,comm=num(b.dataset.fx);const n=str($('bn')&&$('bn').value).trim(),p=cleanPhone($('bp')&&$('bp').value);if(!n||p.length!==10)return sv('Naam aur 10-digit phone daalein');const br={id:'b'+Date.now(),type:'booking',t:title,n,p,f:fee,comm,at:new Date().toISOString()};S.bk.push(br);sy(br);const ph=cleanPhone(S.co.wa);cl();sv('Booked: '+title);if(ph.length===10)window.open(`https://wa.me/91${ph}?text=${encodeURIComponent(title+' | '+n+' | '+p)}`,'_blank','noopener,noreferrer');return}
+  if(a==='join')return op(`<h3>Join</h3><input id="wn" placeholder="Naam"/><input id="wp" placeholder="10-digit Phone"/><input id="ws" placeholder="Category"/><div class="row"><button class="s g" type="button" data-a="wsv">Register</button><button class="s" type="button" data-a="cl">Close</button></div>`);
+  if(a==='wsv'){const n=str($('wn')&&$('wn').value).trim(),p=cleanPhone($('wp')&&$('wp').value),s=str($('ws')&&$('ws').value).trim();if(!n||p.length!==10)return sv('Naam aur 10-digit phone daalein');const wr={id:'w'+Date.now(),type:'worker',n,p,s,at:new Date().toISOString()};S.wk.push(wr);sy(wr);cl();return sv('Workers: '+S.wk.length)}
+  if(a==='launch')return op(`<h3>Launch & Play Store</h3><input id="cn" value="${E(S.co.n)}"/><input id="ct" value="${E(S.co.tg)}"/><input id="cw" value="${E(S.co.wa)}" placeholder="10-digit WhatsApp"/><input id="cp" value="${E(S.co.ps)}" placeholder="https://play.google.com/..."/><div class="g2"><input id="fxr" type="number" min="0" value="${E(fxVal('rozgar'))}"/><input id="fxd" type="number" min="0" value="${E(fxVal('ride'))}"/><input id="fxb" type="number" min="0" value="${E(fxVal('bazaar'))}"/><input id="fxl" type="number" min="0
